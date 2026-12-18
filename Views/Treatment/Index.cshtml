@@ -37,7 +37,7 @@
                 </td>
                 <td>@treatment.Dentist?.Name</td>
                 <td>@treatment.Patient?.Name</td>
-                <td>@EnumHelper.GetDisplayName((TreatmentType)Enum.Parse(typeof(TreatmentType), treatment.TreatmentType))</td>
+                <td>@(Enum.TryParse<TreatmentType>(treatment.TreatmentType, out var treatmentType) ? EnumHelper.GetDisplayName(treatmentType) : treatment.TreatmentType)</td>
                 <td>@treatment.TreatmentDuration</td>
                 <td>@treatment.Price</td>
                 <td>@treatment.TreatmentDescription</td>

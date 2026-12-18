@@ -17,6 +17,6 @@ namespace DentoApp.Data.Abstract
         void Delete(Appointment appointment);
 
         // ID ile Appointment bulmak için
-        Appointment GetById(int id);
+        Appointment? GetById(int id);
     }
 }

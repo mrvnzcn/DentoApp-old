@@ -7,7 +7,7 @@ namespace DentoApp.Data.Abstract
         IQueryable<Patient> Patients { get; }
         void Add(Patient patient);
         void Delete(Patient patient);
-        Patient GetPatientById(int id); 
+        Patient? GetPatientById(int id); 
         void UpdatePatient(Patient patient);
     }
 }

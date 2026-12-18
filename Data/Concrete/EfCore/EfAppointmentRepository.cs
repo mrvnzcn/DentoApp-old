@@ -38,7 +38,7 @@ namespace DentoApp.Data.Concrete.EfCore.Data
         }
 
         // ID ile Appointment bulmak için
-        public Appointment GetById(int id)
+        public Appointment? GetById(int id)
         {
             return _context.Appointments.FirstOrDefault(a => a.Id == id);
         }

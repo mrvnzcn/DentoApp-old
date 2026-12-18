@@ -5,7 +5,7 @@ namespace DentoApp.Services.Abstract
     public interface ITreatmentService
     {
         IQueryable<Treatment> GetTreatments();
-        Treatment GetTreatmentById(int id);
+        Treatment? GetTreatmentById(int id);
         void AddTreatment(Treatment treatment);
         void UpdateTreatment(Treatment treatment);
         bool DeleteTreatment(int id);

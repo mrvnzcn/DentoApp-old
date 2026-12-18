@@ -27,7 +27,7 @@ namespace DentoApp.Data.Concrete
             _context.SaveChanges(); // Değişiklikleri kaydet
         }
 
-        public Patient GetPatientById(int id)
+        public Patient? GetPatientById(int id)
         {
             return _context.Patients
                             .FirstOrDefault(p => p.Id == id);  // Hastanın ID'sine göre ilk eşleşeni döner

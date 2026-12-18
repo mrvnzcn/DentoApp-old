@@ -24,7 +24,7 @@ namespace DentoApp.Services.Concrete
                     .Include(t => t.Dentist);
         }
 
-        public Treatment GetTreatmentById(int id)
+        public Treatment? GetTreatmentById(int id)
         {
             var treatment = _treatmentRepository.Treatments
             .Include(t => t.Dentist)
