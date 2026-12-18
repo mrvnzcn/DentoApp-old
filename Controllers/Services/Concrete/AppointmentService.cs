@@ -23,7 +23,7 @@ namespace DentoApp.Services.Concrete
             return _appointmentRepository.Appointments;
         }
 
-        public Appointment GetAppointmentById(int id)
+        public Appointment? GetAppointmentById(int id)
         {
             return _appointmentRepository.Appointments.FirstOrDefault(t => t.Id == id);
         }

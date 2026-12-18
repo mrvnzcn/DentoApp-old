@@ -17,7 +17,7 @@ namespace DentoApp.Services.Concrete
             return _patientRepository.Patients;
         }
 
-        public Patient GetPatientById(int id)
+        public Patient? GetPatientById(int id)
         {
             return _patientRepository.GetPatientById(id);
         }

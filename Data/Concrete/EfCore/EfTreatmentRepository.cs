@@ -26,7 +26,7 @@ namespace DentoApp.Data.Concrete
             _context.SaveChanges();
         }
 
-        public Treatment GetTreatmentById(int id)
+        public Treatment? GetTreatmentById(int id)
         {
             return _context.Treatments
                             .FirstOrDefault(p => p.Id == id);  // hekimin ID'sine göre ilk eşleşeni döner
